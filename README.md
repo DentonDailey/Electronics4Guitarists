@@ -1,4 +1,4 @@
-# Electronics for Guitarists
+# Electronics for Guitarists Resources
 
 Welcome!
 
@@ -18,7 +18,7 @@ Engineering schematics used throughout the videos.
 
 Spreadsheets and component lists for amplifier projects.
 
-### PSpice Models
+### PSpice Files and Models
 
 Simulation files used in the video demonstrations.
 
