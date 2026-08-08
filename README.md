@@ -1,2 +1,34 @@
-# Electronics4Guitarists
-Downloads, calculators, spreadsheets (Bill of Materials, etc.), schematics, PSpice models, and other resources for the Electronics for Guitarists YouTube channel and textbooks.
+# Electronics for Guitarists
+
+Welcome!
+
+This repository contains the downloadable engineering resources that accompany the **Electronics for Guitarists** YouTube channel and textbooks.
+
+## Available Resources
+
+### Interactive Calculators
+
+- Widlar Current Source Calculator *(coming soon)*
+
+### Schematics
+
+Engineering schematics used throughout the videos.
+
+### Bill of Materials (BOM)
+
+Spreadsheets and component lists for amplifier projects.
+
+### PSpice Models
+
+Simulation files used in the video demonstrations.
+
+---
+
+## About
+
+Created and maintained by **Denton J. Dailey**
+
+Author of *Electronics for Guitarists* and other electrical engineering textbooks.
+
+YouTube:
+**https://youtube.com/@Denton.Dailey**
