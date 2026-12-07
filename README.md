@@ -8,7 +8,7 @@ This repository contains the downloadable engineering resources that accompany t
 
 ### Interactive Calculators
 
-- Widlar Current Source Calculator *(coming soon)*
+- Widlar Current Source Calculator
 
 ### Schematics
 
