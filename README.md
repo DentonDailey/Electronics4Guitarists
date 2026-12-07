@@ -18,6 +18,8 @@ Engineering schematics used throughout the videos.
 
 Spreadsheets and component lists for amplifier projects.
 
+[Complete Guitar Amplifier Design and Build – BOM (Videos 97–105)](https://docs.google.com/spreadsheets/d/1gXrtiAcIDMTHL-u0VhBT0in_Sen_CqvwF8HAini-9g4/edit?usp=sharing)
+
 ### PSpice Files and Models
 
 Simulation files used in the video demonstrations.
