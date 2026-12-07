@@ -8,7 +8,7 @@ This repository contains the downloadable engineering resources that accompany t
 
 ### Interactive Calculators
 
-- Widlar Current Source Calculator
+[Widlar Current Source Calculator](https://dentondailey.github.io/Electronics4Guitarists/calculators/widlar_current_source_calculator.html)
 
 ### Schematics
 
